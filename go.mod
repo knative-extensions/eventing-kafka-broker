@@ -35,10 +35,10 @@ require (
 	k8s.io/client-go v0.36.6
 	k8s.io/code-generator v0.36.6
 	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
-	knative.dev/eventing v0.51.1-0.20261127024105-6fcccf0d6157
+	knative.dev/eventing v0.51.1-0.20261127143708-70387156b345
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
-	knative.dev/pkg v0.0.0-20261127102215-b69fc46e9c17
-	knative.dev/reconciler-test v0.0.0-20261127013309-fff43030f555
+	knative.dev/pkg v0.0.0-20261128164606-138f16908f04
+	knative.dev/reconciler-test v0.0.0-20261127133312-7945b96ca3aa
 	sigs.k8s.io/randfill v1.0.0
 	sigs.k8s.io/yaml v1.6.0
 )
