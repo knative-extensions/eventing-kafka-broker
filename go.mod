@@ -28,17 +28,17 @@ require (
 	go.uber.org/multierr v1.11.0
 	go.uber.org/zap v1.28.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/api v0.36.6
-	k8s.io/apiextensions-apiserver v0.36.6
-	k8s.io/apimachinery v0.36.6
-	k8s.io/apiserver v0.36.6
-	k8s.io/client-go v0.36.6
-	k8s.io/code-generator v0.36.6
+	k8s.io/api v0.36.7
+	k8s.io/apiextensions-apiserver v0.36.7
+	k8s.io/apimachinery v0.36.7
+	k8s.io/apiserver v0.36.7
+	k8s.io/client-go v0.36.7
+	k8s.io/code-generator v0.36.7
 	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
-	knative.dev/eventing v0.51.1-0.20261127143708-70387156b345
+	knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
-	knative.dev/pkg v0.0.0-20261128164606-138f16908f04
-	knative.dev/reconciler-test v0.0.0-20261127133312-7945b96ca3aa
+	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
+	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa
 	sigs.k8s.io/randfill v1.0.0
 	sigs.k8s.io/yaml v1.6.0
 )
